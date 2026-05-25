@@ -1,12 +1,12 @@
-🧠 AI-Based Inventory Demand Predictor using Artificial Neural Networks
+AI-Based Inventory Demand Predictor using Artificial Neural Networks
 
 An AI-powered demand forecasting system designed to predict warehouse inventory demand using Machine Learning and Artificial Neural Networks (ANN). This project focuses on improving inventory planning accuracy by analyzing historical product demand patterns, time-series trends, and warehouse operations data to support smarter supply chain decisions.
 
-📌 Short Description / Purpose
+Short Description / Purpose
 
 The AI-Based Inventory Demand Predictor is a machine learning project developed to forecast future product demand in warehouse and logistics operations. Using historical order demand data, feature engineering, and ANN-based predictive modeling, the system helps businesses reduce overstocking, avoid stockouts, and improve operational efficiency through data-driven inventory management.
 
-⚙️ Tech Stack
+Tech Stack
 
 The project was built using the following tools and technologies:
 
@@ -36,7 +36,7 @@ Order demand quantities
 
 The dataset is structured as time-series data, making it highly suitable for demand forecasting and inventory optimization tasks.
 
-🚀 Features / Highlights
+Features / Highlights
 • Business Problem
 
 Warehouse and logistics companies often rely on manual forecasting methods or traditional statistical approaches that struggle to handle fluctuating demand patterns. Poor forecasting leads to:
